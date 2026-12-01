@@ -3,7 +3,7 @@ All assigned Java Assignments and Labs for CMSC203 taken in the Fall 2026 semest
 
 ## File Structure
 Created using src:
-[Nathan Friend - Tree](https://tree.nathanfriend.com)
+[Nathan Friend - Tree](https://gitlab.com/nfriend/tree-online#what-is-this)
 ```
 CMSC203-Java-Monshi-Fall2026
 ├── Lab4
