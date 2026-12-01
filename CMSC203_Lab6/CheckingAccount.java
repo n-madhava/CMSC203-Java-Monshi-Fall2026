@@ -1,4 +1,3 @@
-
 public class CheckingAccount extends BankAccount 
 {
 	private static final double FEE = 0.15; 
