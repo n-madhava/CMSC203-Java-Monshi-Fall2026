@@ -6,10 +6,13 @@ All assigned Java Assignments and Labs for CMSC203 taken in the Fall 2026 semest
 CMSC203-Java-Monshi-Fall2026
 ├── Lab4
 │   ├── BarChart.java
-│   └── TwoDimArrayPractice.java
+│   ├── TwoDimArrayPractice.java
+│   ├── findMinimum_col4.png
+│   └── findMinimum_col4_alert.png
 └── Lab 6
     ├── AccountDriver.java
     ├── BankingAccount.java
     ├── CheckingAccount.java
-    └── SavingsAccount.java
+    ├── SavingsAccount.java
+    └── console_run.png
 ```
