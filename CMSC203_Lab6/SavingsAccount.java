@@ -1,4 +1,3 @@
-
 public class SavingsAccount extends BankAccount 
 {
 	//the annual interest rate
