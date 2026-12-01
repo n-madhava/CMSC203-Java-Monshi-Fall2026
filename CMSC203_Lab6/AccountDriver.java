@@ -1,6 +1,4 @@
 //Demonstrates the BankAccount and derived classes
-package lab6;
-
 import java.text.*;			// to use Decimal Format
 
 public class AccountDriver
