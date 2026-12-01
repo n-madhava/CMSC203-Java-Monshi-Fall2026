@@ -1,4 +1,3 @@
-package lab6;
 /**Defines any type of bank account*/
 public abstract class BankAccount
 {
